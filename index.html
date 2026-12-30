@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Daily Tasks</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>My Daily Tasks</h1>
+        <p>Organize your day and complete your goals!</p>
+    </header>
+
+    <main>
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <form>
+                <label for="task">Task Title:</label>
+                <input type="text" id="task" placeholder="Enter your task">
+
+                <label for="date">Due Date:</label>
+                <input type="date" id="date">
+
+                <label for="priority">Priority:</label>
+                <select id="priority">
+                    <option>Low</option>
+                    <option>Medium</option>
+                    <option>High</option>
+                </select>
+
+                <button type="button">Add Task</button>
+            </form>
+        </section>
+
+        <section class="task-list">
+            <h2>My Tasks</h2>
+
+            <div class="filters">
+                <button type="button">All</button>
+                <button type="button">Active</button>
+                <button type="button">Completed</button>
+            </div>
+
+            <ul>
+                <li>
+                    <input type="checkbox">
+                    <span>Complete HTML Assignment</span>
+                    <span class="priority high">High</span>
+                    <span>2027-01-02</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Learn CSS Basics</span>
+                    <span class="priority medium">Medium</span>
+                    <span>2027-01-03</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Practice JavaScript</span>
+                    <span class="priority low">Low</span>
+                    <span>2027-01-04</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox" checked>
+                    <span class="completed">Create Project Folder</span>
+                    <span class="priority medium">Medium</span>
+                    <span>2027-01-01</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+
+                <li>
+                    <input type="checkbox">
+                    <span>Study MERN Stack</span>
+                    <span class="priority high">High</span>
+                    <span>2027-01-05</span>
+                    <button type="button">Edit</button>
+                    <button type="button">Delete</button>
+                </li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>My Daily Tasks - Stay Organized, Stay Productive!</p>
+    </footer>
+
+</body>
+</html>
+    
